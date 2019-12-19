@@ -1,0 +1,1 @@
+To get started using this project, please follow the instructions on this page, which describe what you need to install and basic knowledge you need to have before downloading/installing it.
